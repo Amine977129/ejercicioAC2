@@ -1,0 +1,14 @@
+D:\Users\Alum\Desktop\ejercicioAC2\obj\Debug\net8.0\ejercicioAC2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Alum\Desktop\ejercicioAC2\obj\Debug\net8.0\ejercicioAC2.AssemblyInfoInputs.cache
+D:\Users\Alum\Desktop\ejercicioAC2\obj\Debug\net8.0\ejercicioAC2.AssemblyInfo.cs
+D:\Users\Alum\Desktop\ejercicioAC2\obj\Debug\net8.0\ejercicioAC2.csproj.CoreCompileInputs.cache
+D:\Users\Alum\Desktop\ejercicioAC2\bin\Debug\net8.0\ejercicioAC2.exe
+D:\Users\Alum\Desktop\ejercicioAC2\bin\Debug\net8.0\ejercicioAC2.deps.json
+D:\Users\Alum\Desktop\ejercicioAC2\bin\Debug\net8.0\ejercicioAC2.runtimeconfig.json
+D:\Users\Alum\Desktop\ejercicioAC2\bin\Debug\net8.0\ejercicioAC2.dll
+D:\Users\Alum\Desktop\ejercicioAC2\bin\Debug\net8.0\ejercicioAC2.pdb
+D:\Users\Alum\Desktop\ejercicioAC2\obj\Debug\net8.0\ejercicioAC2.dll
+D:\Users\Alum\Desktop\ejercicioAC2\obj\Debug\net8.0\refint\ejercicioAC2.dll
+D:\Users\Alum\Desktop\ejercicioAC2\obj\Debug\net8.0\ejercicioAC2.pdb
+D:\Users\Alum\Desktop\ejercicioAC2\obj\Debug\net8.0\ejercicioAC2.genruntimeconfig.cache
+D:\Users\Alum\Desktop\ejercicioAC2\obj\Debug\net8.0\ref\ejercicioAC2.dll
